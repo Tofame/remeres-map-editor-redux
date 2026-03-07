@@ -119,3 +119,6 @@ data/user/
 compile_commands.json
 /.cache
 /build_clang
+/assets
+config.toml
+data/clients.toml
